@@ -1,4 +1,8 @@
 // Point d'entrée de auth-service (port 3001)
+// Charge le .env de la racine (avec Docker, la variable vient de Compose)
+require('dotenv').config({ path: require('path').join(__dirname, '..', '.env') });
+if (!process.env.JWT_SECRET) throw new Error('JWT_SECRET manquant : créer le fichier .env');
+
 const express = require('express');
 const app = express();
 const PORT = 3001;

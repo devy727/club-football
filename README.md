@@ -6,6 +6,15 @@
 | equipe-service | 3002 | CRUD /joueurs et /equipes (écriture : admin) |
 | paiement-service | 3003 | Cotisations /paiements |
 
+## Secret
+
+Copier `.env.example` en `.env` et choisir un `JWT_SECRET`.
+
+## Avec Docker
+
+    docker compose up --build    # lance les 3 services
+    docker compose down          # les arrête
+
 ## Installation (avec internet, une seule fois)
 
     cd auth-service && npm install

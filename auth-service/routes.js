@@ -3,7 +3,7 @@ const router = require('express').Router();
 const bcrypt = require('bcryptjs');
 const jwt = require('jsonwebtoken');
 
-const SECRET = process.env.JWT_SECRET || 'secret-dev-club';
+const SECRET = process.env.JWT_SECRET; // le même dans les 3 services
 const comptes = []; // en mémoire : vidé à chaque redémarrage
 
 router.post('/register', async (req, res, next) => {

@@ -1,0 +1,16 @@
+services:
+  auth-service:
+    build: ./auth-service
+    ports: ["3001:3001"]
+    environment:
+      - JWT_SECRET=${JWT_SECRET}
+  equipe-service:
+    build: ./equipe-service
+    ports: ["3002:3002"]
+    environment:
+      - JWT_SECRET=${JWT_SECRET}
+  paiement-service:
+    build: ./paiement-service
+    ports: ["3003:3003"]
+    environment:
+      - JWT_SECRET=${JWT_SECRET}

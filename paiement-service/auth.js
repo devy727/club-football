@@ -1,6 +1,6 @@
 // Middlewares JWT
 const jwt = require('jsonwebtoken');
-const SECRET = process.env.JWT_SECRET || 'secret-dev-club'; // le même que auth-service
+const SECRET = process.env.JWT_SECRET; // le même dans les 3 services
 
 // 401 : token absent ou invalide
 function verifierToken(req, res, next) {
